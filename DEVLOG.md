@@ -2,3 +2,4 @@
 
 - 2025-12-30: Tidied up my notes for this repo and parked a few ideas for later.
 - 2026-01-03: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
+- 2026-01-05: Brief check-in: re-ran the usual commands and jotted down the result.
