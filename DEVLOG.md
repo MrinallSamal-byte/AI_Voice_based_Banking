@@ -6,3 +6,4 @@
 - 2026-01-12: Quick planning pass: broke the next bit of work into smaller steps.
 - 2026-01-14: Re-checked a detail in the docs and confirmed it is correct.
 - 2026-01-16: Small progress note: narrowed the next change down to a single file.
+- 2026-01-19: Re-read the README to refresh context; the setup flow still makes sense.
