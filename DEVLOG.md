@@ -9,3 +9,4 @@
 - 2026-01-19: Re-read the README to refresh context; the setup flow still makes sense.
 - 2026-01-24: Looked through the recent changes once more before moving on.
 - 2026-01-30: Checked for leftover placeholders in the notes and flagged two for later.
+- 2026-02-03: Re-read the last few commits to pick up the thread before the next change.
