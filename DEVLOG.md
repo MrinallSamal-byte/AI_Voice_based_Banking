@@ -10,3 +10,4 @@
 - 2026-01-24: Looked through the recent changes once more before moving on.
 - 2026-01-30: Checked for leftover placeholders in the notes and flagged two for later.
 - 2026-02-03: Re-read the last few commits to pick up the thread before the next change.
+- 2026-02-06: Checked that the instructions still line up with the current files.
