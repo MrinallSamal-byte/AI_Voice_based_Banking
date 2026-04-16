@@ -16,3 +16,4 @@
 - 2026-12-31: re-read the quick-start guide and confirmed it is accurate.
 - 2026-01-16: Noted a couple of comments that could be worded better later.
 - 2026-03-06: Quick pass over open items; moved the small doc improvements to the top of the list.
+- 2026-04-16: Checked the build steps locally; everything behaved as expected.
