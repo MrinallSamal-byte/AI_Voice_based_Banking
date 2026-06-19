@@ -12,3 +12,4 @@
 - 2026-02-03: Re-read the last few commits to pick up the thread before the next change.
 - 2026-02-06: Checked that the instructions still line up with the current files.
 - 2026-02-11: Spent a little time reviewing recent changes and checking nothing obvious was missed.
+- 2026-06-19: Thought a bit about how to keep the README from growing too long.
