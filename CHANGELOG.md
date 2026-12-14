@@ -1,0 +1,106 @@
+# Changelog
+
+## December 2026
+
+Documentation improvement series (docs-only PRs). Each entry is one merged PR from this series.
+
+- 2026-11-01: Add voice recognition service operations handbook note (Dec 2026 docs #001).
+- 2026-11-01: Add text-to-speech service operations handbook note (Dec 2026 docs #002).
+- 2026-11-02: Add voiceprint authentication operations handbook note (Dec 2026 docs #003).
+- 2026-11-02: Add nlp service operations handbook note (Dec 2026 docs #004).
+- 2026-11-03: Add ivr service operations handbook note (Dec 2026 docs #005).
+- 2026-11-03: Add payment service operations handbook note (Dec 2026 docs #006).
+- 2026-11-03: Add sms service operations handbook note (Dec 2026 docs #007).
+- 2026-11-04: Add voice routes operations handbook note (Dec 2026 docs #008).
+- 2026-11-04: Add ivr routes operations handbook note (Dec 2026 docs #009).
+- 2026-11-05: Add banking routes operations handbook note (Dec 2026 docs #010).
+- 2026-11-05: Add auth routes operations handbook note (Dec 2026 docs #011).
+- 2026-11-06: Add sms routes operations handbook note (Dec 2026 docs #012).
+- 2026-11-06: Add user model operations handbook note (Dec 2026 docs #013).
+- 2026-11-06: Add transaction model operations handbook note (Dec 2026 docs #014).
+- 2026-11-07: Add voice session model operations handbook note (Dec 2026 docs #015).
+- 2026-11-07: Add security middleware operations handbook note (Dec 2026 docs #016).
+- 2026-11-08: Add database configuration operations handbook note (Dec 2026 docs #017).
+- 2026-11-08: Add backend server operations handbook note (Dec 2026 docs #018).
+- 2026-11-09: Add frontend app operations handbook note (Dec 2026 docs #019).
+- 2026-11-09: Add setup guide operations handbook note (Dec 2026 docs #020).
+- 2026-11-09: Add voice recognition service troubleshooting guide note (Dec 2026 docs #021).
+- 2026-11-10: Add text-to-speech service troubleshooting guide note (Dec 2026 docs #022).
+- 2026-11-10: Add voiceprint authentication troubleshooting guide note (Dec 2026 docs #023).
+- 2026-11-11: Add nlp service troubleshooting guide note (Dec 2026 docs #024).
+- 2026-11-11: Add ivr service troubleshooting guide note (Dec 2026 docs #025).
+- 2026-11-11: Add payment service troubleshooting guide note (Dec 2026 docs #026).
+- 2026-11-12: Add sms service troubleshooting guide note (Dec 2026 docs #027).
+- 2026-11-12: Add voice routes troubleshooting guide note (Dec 2026 docs #028).
+- 2026-11-13: Add ivr routes troubleshooting guide note (Dec 2026 docs #029).
+- 2026-11-13: Add banking routes troubleshooting guide note (Dec 2026 docs #030).
+- 2026-11-14: Add auth routes troubleshooting guide note (Dec 2026 docs #031).
+- 2026-11-14: Add sms routes troubleshooting guide note (Dec 2026 docs #032).
+- 2026-11-14: Add user model troubleshooting guide note (Dec 2026 docs #033).
+- 2026-11-15: Add transaction model troubleshooting guide note (Dec 2026 docs #034).
+- 2026-11-15: Add voice session model troubleshooting guide note (Dec 2026 docs #035).
+- 2026-11-16: Add security middleware troubleshooting guide note (Dec 2026 docs #036).
+- 2026-11-16: Add database configuration troubleshooting guide note (Dec 2026 docs #037).
+- 2026-11-17: Add backend server troubleshooting guide note (Dec 2026 docs #038).
+- 2026-11-17: Add frontend app troubleshooting guide note (Dec 2026 docs #039).
+- 2026-11-17: Add setup guide troubleshooting guide note (Dec 2026 docs #040).
+- 2026-11-18: Add voice recognition service accessibility checklist note (Dec 2026 docs #041).
+- 2026-11-18: Add text-to-speech service accessibility checklist note (Dec 2026 docs #042).
+- 2026-11-19: Add voiceprint authentication accessibility checklist note (Dec 2026 docs #043).
+- 2026-11-19: Add nlp service accessibility checklist note (Dec 2026 docs #044).
+- 2026-11-20: Add ivr service accessibility checklist note (Dec 2026 docs #045).
+- 2026-11-20: Add payment service accessibility checklist note (Dec 2026 docs #046).
+- 2026-11-20: Add sms service accessibility checklist note (Dec 2026 docs #047).
+- 2026-11-21: Add voice routes accessibility checklist note (Dec 2026 docs #048).
+- 2026-11-21: Add ivr routes accessibility checklist note (Dec 2026 docs #049).
+- 2026-11-22: Add banking routes accessibility checklist note (Dec 2026 docs #050).
+- 2026-11-22: Add auth routes accessibility checklist note (Dec 2026 docs #051).
+- 2026-11-23: Add sms routes accessibility checklist note (Dec 2026 docs #052).
+- 2026-11-23: Add user model accessibility checklist note (Dec 2026 docs #053).
+- 2026-11-23: Add transaction model accessibility checklist note (Dec 2026 docs #054).
+- 2026-11-24: Add voice session model accessibility checklist note (Dec 2026 docs #055).
+- 2026-11-24: Add security middleware accessibility checklist note (Dec 2026 docs #056).
+- 2026-11-25: Add database configuration accessibility checklist note (Dec 2026 docs #057).
+- 2026-11-25: Add backend server accessibility checklist note (Dec 2026 docs #058).
+- 2026-11-25: Add frontend app accessibility checklist note (Dec 2026 docs #059).
+- 2026-11-26: Add setup guide accessibility checklist note (Dec 2026 docs #060).
+- 2026-11-26: Add voice recognition service testing notes note (Dec 2026 docs #061).
+- 2026-11-27: Add text-to-speech service testing notes note (Dec 2026 docs #062).
+- 2026-11-27: Add voiceprint authentication testing notes note (Dec 2026 docs #063).
+- 2026-11-28: Add nlp service testing notes note (Dec 2026 docs #064).
+- 2026-11-28: Add ivr service testing notes note (Dec 2026 docs #065).
+- 2026-11-28: Add payment service testing notes note (Dec 2026 docs #066).
+- 2026-11-29: Add sms service testing notes note (Dec 2026 docs #067).
+- 2026-11-29: Add voice routes testing notes note (Dec 2026 docs #068).
+- 2026-11-30: Add ivr routes testing notes note (Dec 2026 docs #069).
+- 2026-11-30: Add banking routes testing notes note (Dec 2026 docs #070).
+- 2026-12-01: Add auth routes testing notes note (Dec 2026 docs #071).
+- 2026-12-01: Add sms routes testing notes note (Dec 2026 docs #072).
+- 2026-12-01: Add user model testing notes note (Dec 2026 docs #073).
+- 2026-12-02: Add transaction model testing notes note (Dec 2026 docs #074).
+- 2026-12-02: Add voice session model testing notes note (Dec 2026 docs #075).
+- 2026-12-03: Add security middleware testing notes note (Dec 2026 docs #076).
+- 2026-12-03: Add database configuration testing notes note (Dec 2026 docs #077).
+- 2026-12-04: Add backend server testing notes note (Dec 2026 docs #078).
+- 2026-12-04: Add frontend app testing notes note (Dec 2026 docs #079).
+- 2026-12-04: Add setup guide testing notes note (Dec 2026 docs #080).
+- 2026-12-05: Add voice recognition service maintenance checklist note (Dec 2026 docs #081).
+- 2026-12-05: Add text-to-speech service maintenance checklist note (Dec 2026 docs #082).
+- 2026-12-06: Add voiceprint authentication maintenance checklist note (Dec 2026 docs #083).
+- 2026-12-06: Add nlp service maintenance checklist note (Dec 2026 docs #084).
+- 2026-12-07: Add ivr service maintenance checklist note (Dec 2026 docs #085).
+- 2026-12-07: Add payment service maintenance checklist note (Dec 2026 docs #086).
+- 2026-12-07: Add sms service maintenance checklist note (Dec 2026 docs #087).
+- 2026-12-08: Add voice routes maintenance checklist note (Dec 2026 docs #088).
+- 2026-12-08: Add ivr routes maintenance checklist note (Dec 2026 docs #089).
+- 2026-12-09: Add banking routes maintenance checklist note (Dec 2026 docs #090).
+- 2026-12-09: Add auth routes maintenance checklist note (Dec 2026 docs #091).
+- 2026-12-09: Add sms routes maintenance checklist note (Dec 2026 docs #092).
+- 2026-12-10: Add user model maintenance checklist note (Dec 2026 docs #093).
+- 2026-12-10: Add transaction model maintenance checklist note (Dec 2026 docs #094).
+- 2026-12-11: Add voice session model maintenance checklist note (Dec 2026 docs #095).
+- 2026-12-11: Add security middleware maintenance checklist note (Dec 2026 docs #096).
+- 2026-12-12: Add database configuration maintenance checklist note (Dec 2026 docs #097).
+- 2026-12-12: Add backend server maintenance checklist note (Dec 2026 docs #098).
+- 2026-12-12: Add frontend app maintenance checklist note (Dec 2026 docs #099).
+- 2026-12-13: Add setup guide maintenance checklist note (Dec 2026 docs #100).
