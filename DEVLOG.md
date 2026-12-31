@@ -13,3 +13,4 @@
 - 2026-02-06: Checked that the instructions still line up with the current files.
 - 2026-02-11: Spent a little time reviewing recent changes and checking nothing obvious was missed.
 - 2026-06-19: Thought a bit about how to keep the README from growing too long.
+- 2026-12-31: re-read the quick-start guide and confirmed it is accurate.
